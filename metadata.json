@@ -1,0 +1,6 @@
+{
+  "name": "OMNI LIFE",
+  "description": "The ultimate open-world text-based life simulator of geopolitics, royalty, crime, pregnancy, and corporate empires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
